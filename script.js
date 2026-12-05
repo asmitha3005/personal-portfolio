@@ -1,210 +1,162 @@
-// ===================================
-// TYPING ANIMATION
-// ===================================
+/* MOBILE NAVIGATION */
 
+const menuToggle = document.querySelector('.menu-toggle');
+const navLinks = document.querySelector('.nav-links');
+
+if (menuToggle && navLinks) {
+menuToggle.addEventListener('click', () => {
+navLinks.classList.toggle('active');
+});
+
+navLinks.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+        navLinks.classList.remove('active');
+    });
+});
+
+}
+
+/* TYPING ANIMATION */
+
+const typingElement = document.querySelector('#typing');
+
+if (typingElement) {
 const roles = [
-"AI & ML Enthusiast",
-"Data Science Learner",
-"Python Developer",
-"Generative AI Explorer",
-"Future AI Engineer"
+'AI & ML Engineer',
+'Data Science Enthusiast',
+'Python Developer',
+'Generative AI Explorer',
+'Problem Solver'
 ];
 
 let roleIndex = 0;
 let charIndex = 0;
 let deleting = false;
 
-const typingElement = document.getElementById("typing");
-
 function typeEffect() {
+    const currentRole = roles[roleIndex];
 
-const current = roles[roleIndex];
+    if (deleting) {
+        charIndex--;
+    } else {
+        charIndex++;
+    }
 
-if (!deleting) {
+    typingElement.textContent = currentRole.substring(0, charIndex);
 
-typingElement.textContent = current.substring(0, charIndex + 1);
-charIndex++;
+    let speed = deleting ? 45 : 90;
 
-if (charIndex === current.length) {
-deleting = true;
-setTimeout(typeEffect, 1200);
-return;
-}
+    if (!deleting && charIndex === currentRole.length) {
+        deleting = true;
+        speed = 1300;
+    } else if (deleting && charIndex === 0) {
+        deleting = false;
+        roleIndex = (roleIndex + 1) % roles.length;
+        speed = 400;
+    }
 
-} else {
-
-typingElement.textContent = current.substring(0, charIndex - 1);
-charIndex--;
-
-if (charIndex === 0) {
-deleting = false;
-roleIndex = (roleIndex + 1) % roles.length;
-}
-
-}
-
-setTimeout(typeEffect, deleting ? 45 : 90);
+    setTimeout(typeEffect, speed);
 }
 
 typeEffect();
 
-// ===================================
-// MOBILE NAVIGATION
-// ===================================
+}
 
-const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.querySelector(".nav-links");
+/* SCROLL REVEAL ANIMATION */
 
-menuButton.addEventListener("click", () => {
-navigation.classList.toggle("open");
+const revealElements = document.querySelectorAll(
+'.section, .project-card, .skill-card, .timeline-item, .contact-box'
+);
+
+revealElements.forEach(element => {
+element.classList.add('reveal');
 });
 
-document.querySelectorAll(".nav-links a").forEach(link => {
-link.addEventListener("click", () => {
-navigation.classList.remove("open");
-});
-});
-
-// ===================================
-// SCROLL REVEAL
-// ===================================
-
-const observer = new IntersectionObserver(entries => {
-
+const revealObserver = new IntersectionObserver(entries => {
 entries.forEach(entry => {
-
 if (entry.isIntersecting) {
-
-entry.target.classList.add("visible");
-
-observer.unobserve(entry.target);
-
+entry.target.classList.add('active');
+revealObserver.unobserve(entry.target);
 }
+});
+}, {
+threshold: 0.12
+});
+
+revealElements.forEach(element => {
+revealObserver.observe(element);
+});
+
+/* NAVBAR SCROLL EFFECT */
+
+const navbar = document.querySelector('.navbar');
+
+window.addEventListener('scroll', () => {
+if (navbar) {
+navbar.style.boxShadow =
+window.scrollY > 40
+? '0 8px 35px rgba(0,0,0,0.35)'
+: 'none';
+}
+});
+
+/* 3D TILT EFFECT */
+
+const tiltCards = document.querySelectorAll(
+'.project-card, .skill-card'
+);
+
+tiltCards.forEach(card => {
+card.addEventListener('mousemove', event => {
+if (window.innerWidth <= 650) return;
+
+    const rect = card.getBoundingClientRect();
+
+    const x = event.clientX - rect.left;
+    const y = event.clientY - rect.top;
+
+    const centerX = rect.width / 2;
+    const centerY = rect.height / 2;
+
+    const rotateX = (centerY - y) / 18;
+    const rotateY = (x - centerX) / 18;
+
+    card.style.transform =
+        `perspective(900px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateY(-5px)`;
+});
+
+card.addEventListener('mouseleave', () => {
+    card.style.transform = '';
+});
 
 });
 
-}, {threshold:0.12});
+/* HERO SPHERE MOUSE MOVEMENT */
 
-document.querySelectorAll(".section, .skill-card, .project-card, .timeline-item")
-.forEach(element => {
-element.classList.add("reveal");
-observer.observe(element);
+const sphere = document.querySelector('.ai-sphere');
+
+if (sphere && window.innerWidth > 650) {
+document.addEventListener('mousemove', event => {
+const x = (event.clientX / window.innerWidth - 0.5) * 12;
+const y = (event.clientY / window.innerHeight - 0.5) * 12;
+
+    sphere.style.marginLeft = `${x}px`;
+    sphere.style.marginTop = `${y}px`;
 });
 
-// ===================================
-// THREE.JS 3D PARTICLES
-// ===================================
-
-if (window.THREE) {
-
-const canvas = document.getElementById("scene");
-
-const renderer = new THREE.WebGLRenderer({
-canvas:canvas,
-alpha:true,
-antialias:true
-});
-
-renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.7));
-
-const scene = new THREE.Scene();
-
-const camera = new THREE.PerspectiveCamera(55, 1, 0.1, 100);
-
-camera.position.z = 12;
-
-const group = new THREE.Group();
-
-scene.add(group);
-
-const geometry = new THREE.BufferGeometry();
-
-const count = 900;
-
-const positions = new Float32Array(count * 3);
-
-for (let i = 0; i < count; i++) {
-
-positions[i * 3] = (Math.random() - 0.5) * 17;
-
-positions[i * 3 + 1] = (Math.random() - 0.5) * 13;
-
-positions[i * 3 + 2] = (Math.random() - 0.5) * 9;
-
 }
 
-geometry.setAttribute(
-"position",
-new THREE.BufferAttribute(positions, 3)
+/* CURRENT YEAR */
+
+const yearElement = document.querySelector('#year');
+
+if (yearElement) {
+yearElement.textContent = new Date().getFullYear();
+}
+
+/* CONSOLE MESSAGE */
+
+console.log(
+'%cWelcome to Asmitha Sai Portfolio!',
+'color:#b69aff;font-size:16px;font-weight:bold;'
 );
-
-const particles = new THREE.Points(
-geometry,
-new THREE.PointsMaterial({
-color:0xaaa0ff,
-size:0.035,
-transparent:true,
-opacity:0.8
-})
-);
-
-group.add(particles);
-
-// 3D WIREFRAME SHAPE
-
-const shape = new THREE.Mesh(
-
-new THREE.IcosahedronGeometry(3, 2),
-
-new THREE.MeshBasicMaterial({
-color:0x8b83ff,
-wireframe:true,
-transparent:true,
-opacity:0.12
-})
-
-);
-
-shape.position.set(1, 0, -1);
-
-group.add(shape);
-
-// RESPONSIVE CANVAS
-
-function resizeScene() {
-
-const width = canvas.clientWidth || window.innerWidth * 0.6;
-
-const height = canvas.clientHeight || 700;
-
-renderer.setSize(width, height, false);
-
-camera.aspect = width / height;
-
-camera.updateProjectionMatrix();
-
-}
-
-resizeScene();
-
-window.addEventListener("resize", resizeScene);
-
-// ANIMATION LOOP
-
-function animate() {
-
-requestAnimationFrame(animate);
-
-particles.rotation.y += 0.0005;
-
-shape.rotation.x += 0.001;
-
-shape.rotation.y += 0.002;
-
-renderer.render(scene, camera);
-
-}
-
-animate();
-
-}
