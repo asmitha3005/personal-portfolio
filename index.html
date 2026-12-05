@@ -1,145 +1,159 @@
-<!DOCTYPE html>
-<html lang="en">
+<!DOCTYPE html><html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Asmitha Sai | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
-</head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080b16">
+<meta name="description" content="Uppalapati Asmitha Sai | AI & ML Engineer, Data Science Enthusiast and Developer">
+<title>Asmitha Sai | AI & ML Portfolio</title><link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head><body><canvas id="scene"></canvas>
 
-<body>
+<header class="navbar">
+<a href="#home" class="logo">A<span>.</span> ASMITHA SAI</a><button class="menu-toggle" aria-label="Toggle navigation">☰</button>
 
-<header>
-  <h1>Uppalapati Asmitha Sai</h1>
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#about">About</a>
-    <a href="#education">Education</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#contact">Contact</a>
-  </nav>
-</header>
-
-<!-- HERO -->
-<section id="home" class="hero">
-  <div>
-    <h2>Hi, I'm <span>Asmitha Sai</span></h2>
-    <p id="typing"></p>
-    <a href="#contact" class="btn">Let's Connect</a>
-  </div>
-</section>
-
-<!-- ABOUT -->
-<section id="about" class="section">
-  <h2>About Me</h2>
-  <p>
-    I am Uppalapati Asmitha Sai, a passionate and dedicated Computer Science Engineering student
-    specializing in Artificial Intelligence and Machine Learning. I am highly interested in building
-    modern web applications, intelligent systems, and real-world problem-solving solutions using
-    technology. I continuously work on improving my skills in Full Stack Development and Machine Learning.
-    I believe in learning by doing and have actively participated in internships, certifications,
-    and technical projects to gain strong practical experience. My goal is to become a skilled software
-    engineer contributing to innovative and impactful tech solutions.
-  </p>
-</section>
-
-<!-- EDUCATION -->
-<section id="education" class="section dark">
-  <h2>Education</h2>
-
-  <p>
-    I am currently pursuing my Bachelor of Technology (B.Tech) in Computer Science Engineering with
-    specialization in Artificial Intelligence and Machine Learning at 
-    <b>Sanskriti University</b>. During my academic journey, I have built a strong foundation in
-    programming, data structures, algorithms, database management, web development, and machine learning
-    concepts. I am continuously improving my technical and analytical thinking skills through hands-on
-    projects and academic learning.
-  </p>
-</section>
-
-<!-- SKILLS -->
-<section id="skills" class="section">
-  <h2>Technical Skills</h2>
-
-  <div class="grid">
-    <div class="card">HTML5</div>
-    <div class="card">CSS3</div>
-    <div class="card">JavaScript</div>
-    <div class="card">Python</div>
-    <div class="card">Machine Learning</div>
-    <div class="card">SQL</div>
-    <div class="card">Git & GitHub</div>
-    <div class="card">React (Basics)</div>
-  </div>
-</section>
-
-<!-- PROJECTS -->
-<section id="projects" class="section dark">
-  <h2>Projects & Experience</h2>
-
-  <div class="card">
-    <h3>Car Price Prediction (Machine Learning Project)</h3>
-    <p>
-      Developed a machine learning model using Python that predicts car prices based on multiple features
-      such as brand, fuel type, mileage, year, and engine specifications. The project involved data
-      preprocessing, feature selection, model training, and evaluation. This helped me gain strong
-      practical knowledge in data science and predictive modeling.
-    </p>
-  </div>
-
-  <div class="card">
-    <h3>Agriculture Web Platform</h3>
-    <p>
-      Designed and developed a responsive web application using HTML, CSS, and JavaScript to provide
-      agriculture-related information and services. The project focused on user-friendly UI design,
-      responsiveness, and clean frontend structure.
-    </p>
-  </div>
-
-  <div class="card">
-    <h3>Internship Experience</h3>
-    <p>
-      Completed internships in Machine Learning and Web Development where I gained hands-on experience
-      in real-world project development, problem-solving, and teamwork. I worked with datasets,
-      built models, and improved my coding efficiency.
-    </p>
-  </div>
-</section>
-
-<!-- CERTIFICATIONS -->
-<section id="certifications" class="section">
-  <h2>Certifications & Achievements</h2>
-
-  <div class="grid">
-    <div class="card">Web Development – IIT Guwahati (iStop Certified)</div>
-    <div class="card">Tata Virtual Experience Program – Forage</div>
-    <div class="card">SQL Bootcamp – Let's Upgrade</div>
-    <div class="card">JavaScript Bootcamp</div>
-    <div class="card">Machine Learning Course Certificate</div>
-    <div class="card">College Project Expo (Spark Event) Participation Certificate</div>
-  </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact" class="section dark">
-  <h2>Contact Me</h2>
-
-  <p><b>Phone:</b> 8885040955</p>
-  <p><b>Email:</b> asmithasai890@gmail.com</p>
-
-  <div class="contact">
-    <a href="mailto:asmithasai890@gmail.com">Email Me</a>
-    <a href="https://github.com/asmitha3005">GitHub</a>
-    <a href="https://www.linkedin.com/in/asmitha-sai-1630042bb?utm_source=share_via&utm_content=profile&utm_medium=member_android">LinkedIn</a>
-  </div>
-</section>
-
-<footer>
-  <p>© 2026 Uppalapati Asmitha Sai | Built with Passion</p>
-</footer>
-
-<script src="script.js"></script>
-</body>
-</html>
+<nav class="nav-links">
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#education">Education</a>
+<a href="#contact" class="contact-btn">Contact ↗</a>
+</nav>
+</header><main><!-- HERO SECTION --><section class="hero section" id="home"><div class="hero-content reveal"><div class="availability">
+<span></span> OPEN TO INTERNSHIP OPPORTUNITIES
+</div><p class="intro">HELLO, I'M</p><h1>Uppalapati<br>
+<span class="gradient">Asmitha Sai.</span>
+</h1><h2>I am a <span id="typing"></span></h2><p class="hero-description">
+A Computer Science Engineering student specialising in Artificial Intelligence and Machine Learning.
+Passionate about Data Science, Generative AI and building intelligent solutions for real-world problems.
+</p><div class="hero-buttons">
+<a href="#projects" class="primary-btn">Explore My Work ↗</a>
+<a href="resume.pdf" target="_blank" class="secondary-btn">Download Resume ↓</a>
+</div><div class="social-links">
+<a href="https://github.com/asmitha3005" target="_blank">GITHUB ↗</a>
+<a href="https://www.linkedin.com/in/asmitha-sai-uppalapati-1630042bb/" target="_blank">LINKEDIN ↗</a>
+<a href="mailto:asmithasai890@gmail.com">EMAIL ↗</a>
+</div></div><div class="hero-visual reveal">
+<div class="orbit orbit1"></div>
+<div class="orbit orbit2"></div><div class="ai-sphere">
+<div class="sphere-text">AI <span>×</span> ML</div>
+</div><div class="floating-card card1">✦ DATA SCIENCE</div>
+<div class="floating-card card2">⌘ PYTHON</div>
+<div class="floating-card card3">◈ GENERATIVE AI</div>
+</div></section><!-- ABOUT --><section class="section" id="about"><div class="section-label">01 — ABOUT ME</div><div class="about-grid"><h2 class="section-title">
+Curious mind.<br>
+<span class="muted">Practical builder.</span>
+</h2><div class="about-text"><p class="lead">
+I'm Uppalapati Asmitha Sai, a final-year B.Tech student in Computer Science Engineering with a specialisation in Artificial Intelligence and Machine Learning at Sanskriti University.
+</p><p>
+I enjoy developing intelligent applications, exploring machine-learning algorithms, analysing data and creating useful web experiences.
+</p><p>
+Currently learning Data Science with Generative AI at Medha Institute of Technology, while exploring Prompt Engineering and Agentic AI.
+</p><div class="stats">
+<div><strong>AI/ML</strong><span>Specialisation</span></div>
+<div><strong>6+</strong><span>Projects</span></div>
+<div><strong>∞</strong><span>Learning mindset</span></div>
+</div></div>
+</div>
+</section><!-- SKILLS --><section class="section" id="skills"><div class="section-label">02 — MY TOOLKIT</div><h2 class="section-title">
+Technical <span class="gradient">Expertise.</span>
+</h2><div class="skill-grid"><div class="skill-card"><span>⌘</span><h3>Programming</h3><p>Python, JavaScript, SQL</p></div><div class="skill-card"><span>◉</span><h3>Artificial Intelligence</h3><p>Machine Learning, TensorFlow, Scikit-learn</p></div><div class="skill-card"><span>▤</span><h3>Data Science</h3><p>Pandas, NumPy, Data Analysis, EDA</p></div><div class="skill-card"><span>◇</span><h3>Web Development</h3><p>HTML, CSS, JavaScript, Flask</p></div><div class="skill-card"><span>✳</span><h3>Generative AI</h3><p>Prompt Engineering, Agentic AI concepts</p></div><div class="skill-card"><span>⌬</span><h3>Developer Tools</h3><p>Git, GitHub, VS Code, Google Colab</p></div></div>
+</section><!-- PROJECTS --><section class="section" id="projects"><div class="section-label">03 — MY WORK</div><h2 class="section-title">
+Featured <span class="gradient">Projects.</span>
+</h2><div class="project-grid"><article class="project-card featured">
+<div class="project-art agriculture">🌱<span>AI AGRICULTURE</span></div>
+<div class="project-info">
+<small>01 / MACHINE LEARNING</small>
+<h3>AgriMind — AI Agriculture Assistant</h3>
+<p>A Flask-based intelligent agriculture application using a trained deep-learning model for plant disease identification and agricultural guidance.</p>
+<div class="tags"><span>Python</span><span>Flask</span><span>TensorFlow</span><span>HTML/CSS</span></div>
+<a href="https://agriculture-9gm5.onrender.com" target="_blank">LIVE DEMO ↗</a>
+<a href="https://github.com/asmitha3005/agriculture" target="_blank">SOURCE CODE ↗</a>
+</div>
+</article><article class="project-card">
+<div class="project-art data">📊<span>PREDICTIVE ANALYTICS</span></div>
+<div class="project-info">
+<small>02 / DATA SCIENCE</small>
+<h3>Car Price Prediction</h3>
+<p>A machine-learning project involving data preprocessing, feature engineering and predictive modelling to estimate vehicle prices.</p>
+<div class="tags"><span>Python</span><span>Pandas</span><span>Scikit-learn</span></div>
+<a href="https://github.com/asmitha3005" target="_blank">VIEW PROJECT ↗</a>
+</div>
+</article><article class="project-card">
+<div class="project-art house">🏠<span>REGRESSION MODEL</span></div>
+<div class="project-info">
+<small>03 / MACHINE LEARNING</small>
+<h3>House Price Prediction</h3>
+<p>A regression-based project that estimates property prices using structured data and machine-learning techniques.</p>
+<div class="tags"><span>Python</span><span>Random Forest</span></div>
+<a href="https://github.com/asmitha3005/house-price-prediction" target="_blank">SOURCE CODE ↗</a>
+</div>
+</article><article class="project-card">
+<div class="project-art health">♡<span>HEALTHCARE AI</span></div>
+<div class="project-info">
+<small>04 / CLASSIFICATION</small>
+<h3>Diabetes & Kidney Disease Prediction</h3>
+<p>Predictive classification projects using machine-learning techniques to explore structured healthcare datasets.</p>
+<div class="tags"><span>Python</span><span>Machine Learning</span></div>
+<a href="https://github.com/asmitha3005" target="_blank">VIEW PROJECTS ↗</a>
+</div>
+</article><article class="project-card">
+<div class="project-art energy">⚡<span>ENERGY ANALYTICS</span></div>
+<div class="project-info">
+<small>05 / DATA SCIENCE</small>
+<h3>Charge Without Spikes</h3>
+<p>An applied machine-learning assessment involving charging-demand analysis, quantile predictions and safety validation.</p>
+<div class="tags"><span>Python</span><span>Forecasting</span><span>Model Evaluation</span></div>
+<a href="https://github.com/asmitha3005/charge-without-spikes" target="_blank">SOURCE CODE ↗</a>
+</div>
+</article><article class="project-card">
+<div class="project-art web">⌘<span>WEB DEVELOPMENT</span></div>
+<div class="project-info">
+<small>06 / FRONTEND</small>
+<h3>Student Portal Website</h3>
+<p>A student-focused website developed to practise responsive layouts and frontend development fundamentals.</p>
+<div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+<a href="https://github.com/asmitha3005" target="_blank">VIEW PROJECT ↗</a>
+</div>
+</article></div>
+</section><!-- EDUCATION --><section class="section" id="education"><div class="section-label">04 — EDUCATION & ACHIEVEMENTS</div><h2 class="section-title">My Learning <span class="gradient">Journey.</span></h2><div class="timeline"><div class="timeline-item">
+<small>FINAL YEAR</small>
+<h3>B.Tech — Computer Science Engineering (AI & ML)</h3>
+<p>Sanskriti University, Mathura</p>
+</div><div class="timeline-item">
+<small>ONGOING</small>
+<h3>Data Science with Generative AI</h3>
+<p>Medha Institute of Technology</p>
+</div><div class="timeline-item">
+<small>CERTIFICATION</small>
+<h3>Web Development</h3>
+<p>iStop — Certified by IIT Guwahati</p>
+</div><div class="timeline-item">
+<small>VIRTUAL EXPERIENCE</small>
+<h3>Tata Virtual Experience Program</h3>
+<p>Forage</p>
+</div><div class="timeline-item">
+<small>ACHIEVEMENT</small>
+<h3>Project Expo — Spark</h3>
+<p>Second Place Recognition</p>
+</div></div><div class="certifications">
+<strong>ADDITIONAL CERTIFICATIONS</strong>
+<p>SQL · JavaScript · HTML/CSS Bootcamps · Generative AI Prompting · Machine Learning Training</p>
+</div></section><!-- CONTACT --><section class="section" id="contact"><div class="section-label">05 — LET'S CONNECT</div><div class="contact-box"><div>
+<p>HAVE AN OPPORTUNITY?</p>
+<h2>Let's build<br><span class="gradient">something meaningful.</span></h2>
+<p class="contact-description">
+Interested in AI/ML, Data Science, Generative AI and Software Development opportunities.
+</p>
+</div><div class="contact-details">
+<a href="mailto:asmithasai890@gmail.com">Email Me ↗</a>
+<a href="https://www.linkedin.com/in/asmitha-sai-uppalapati-1630042bb/" target="_blank">LinkedIn ↗</a>
+<a href="https://github.com/asmitha3005" target="_blank">GitHub ↗</a>
+</div></div>
+</section></main><footer>
+<a href="#home" class="logo">A<span>.</span> ASMITHA SAI</a>
+<p>DESIGNED WITH CURIOSITY · © 2026</p>
+<a href="#home">BACK TO TOP ↑</a>
+</footer><script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r152/three.min.js"></script><script src="script.js"></script></body>
+                                                                                                                                                                                                                     </html>
