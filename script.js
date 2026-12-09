@@ -1,44 +1,33 @@
 
-// Mobile navigation
+// MOBILE NAVIGATION
 const menuToggle = document.getElementById("menuToggle");
-const nav = document.getElementById("nav");
+const navLinks = document.getElementById("navLinks");
 
-menuToggle.addEventListener("click", () => {
-  nav.classList.toggle("open");
-});
-
-document.querySelectorAll(".nav a").forEach(link => {
-  link.addEventListener("click", () => {
-    nav.classList.remove("open");
+if (menuToggle && navLinks) {
+  menuToggle.addEventListener("click", () => {
+    navLinks.classList.toggle("open");
+    menuToggle.classList.toggle("active");
   });
-});
 
-// Reveal elements when scrolling
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      revealObserver.unobserve(entry.target);
-    }
+  navLinks.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuToggle.classList.remove("active");
+    });
   });
-}, {
-  threshold: 0.12
-});
+}
 
-document.querySelectorAll(".reveal").forEach(element => {
-  revealObserver.observe(element);
-});
+// ROTATING HERO TEXT
+const changingRole = document.getElementById("changingRole");
 
-// Rotating professional interests
 const roles = [
   "Artificial Intelligence",
   "Machine Learning",
   "Data Science",
   "Generative AI",
-  "Web Development"
+  "Creative Development"
 ];
 
-const changingRole = document.getElementById("changingRole");
 let roleIndex = 0;
 
 if (changingRole) {
@@ -50,30 +39,102 @@ if (changingRole) {
       changingRole.textContent = roles[roleIndex];
       changingRole.style.opacity = "1";
     }, 250);
-  }, 2400);
+  }, 2300);
 
   changingRole.style.transition = "opacity .25s ease";
 }
 
-// Current year
-document.getElementById("year").textContent = new Date().getFullYear();
+// CURRENT YEAR
+const yearElement = document.getElementById("year");
 
-// Subtle 3D movement on the hero object
-const heroArt = document.querySelector(".hero-art");
-const core = document.querySelector(".core");
+if (yearElement) {
+  yearElement.textContent = new Date().getFullYear();
+}
 
-if (heroArt && core && window.matchMedia("(pointer: fine)").matches) {
-  heroArt.addEventListener("mousemove", event => {
-    const bounds = heroArt.getBoundingClientRect();
+// BACK TO TOP
+const backToTop = document.getElementById("backToTop");
 
-    const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-    const y = (event.clientY - bounds.top) / bounds.height - 0.5;
+window.addEventListener("scroll", () => {
+  if (backToTop) {
+    backToTop.classList.toggle("show", window.scrollY > 450);
+  }
+});
 
-    core.style.transform =
-      `translate(${x * 13}px, ${y * 13}px) rotateY(${x * 12}deg) rotateX(${-y * 12}deg)`;
+if (backToTop) {
+  backToTop.addEventListener("click", () => {
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  });
+}
+
+// ACTIVE NAVIGATION LINK
+const sections = document.querySelectorAll("main section[id]");
+const navItems = document.querySelectorAll(".nav-links a[href^='#']");
+
+const activeSectionObserver = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        navItems.forEach(link => {
+          link.classList.toggle(
+            "active",
+            link.getAttribute("href") === `#${entry.target.id}`
+          );
+        });
+      }
+    });
+  },
+  {
+    rootMargin: "-35% 0px -55% 0px"
+  }
+);
+
+sections.forEach(section => activeSectionObserver.observe(section));
+
+// REVEAL SECTIONS ON SCROLL
+const revealElements = document.querySelectorAll(
+  ".section-heading, .about-main, .profile-card, .skill-panel, " +
+  ".project-card, .certificate-card, .education-item, " +
+  ".achievement-strip, .contact-panel"
+);
+
+revealElements.forEach(element => {
+  element.classList.add("reveal");
+});
+
+const revealObserver = new IntersectionObserver(
+  entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add("visible");
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  },
+  {
+    threshold: 0.12
+  }
+);
+
+revealElements.forEach(element => revealObserver.observe(element));
+
+// SUBTLE POINTER MOVEMENT ON HERO VISUAL
+const heroVisual = document.querySelector(".hero-visual");
+
+if (heroVisual && window.matchMedia("(pointer: fine)").matches) {
+  heroVisual.addEventListener("mousemove", event => {
+    const rect = heroVisual.getBoundingClientRect();
+    const x = (event.clientX - rect.left) / rect.width - 0.5;
+    const y = (event.clientY - rect.top) / rect.height - 0.5;
+
+    heroVisual.style.setProperty("--pointer-x", `${x * 12}px`);
+    heroVisual.style.setProperty("--pointer-y", `${y * 12}px`);
   });
 
-  heroArt.addEventListener("mouseleave", () => {
-    core.style.transform = "";
+  heroVisual.addEventListener("mouseleave", () => {
+    heroVisual.style.setProperty("--pointer-x", "0px");
+    heroVisual.style.setProperty("--pointer-y", "0px");
   });
 }
