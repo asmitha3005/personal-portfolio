@@ -4,297 +4,442 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#080a0e">
-  <title>Uppalapati Asmitha Sai | AI & Technology</title>
-  <meta name="description" content="Portfolio of Uppalapati Asmitha Sai — AI & ML enthusiast, Python developer and web developer.">
+  <meta name="theme-color" content="#171c25">
+  <meta name="description" content="Uppalapati Asmitha Sai — AI & ML student, aspiring AI/ML engineer, Python developer and web developer.">
+  <title>Uppalapati Asmitha Sai | AI, ML & Technology Portfolio</title>
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
   <link rel="stylesheet" href="style.css">
-  <script type="importmap">
-    {
-      "imports": {
-        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js"
-      }
-    }
-  </script>
 </head>
+
 <body>
-  <div class="noise"></div>
-  <div class="page-grid"></div>
+  <div class="page-glow glow-one"></div>
+  <div class="page-glow glow-two"></div>
 
   <header class="header">
-    <a class="brand" href="#home">AS<span>/</span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">MENU <span>+</span></button>
-    <nav id="navigation">
-      <a href="#about">ABOUT</a>
-      <a href="#expertise">EXPERTISE</a>
-      <a href="#work">SELECTED WORK</a>
-      <a href="#education">EDUCATION</a>
-      <a href="#contact" class="nav-cta">CONTACT <span>↗</span></a>
+    <a href="#home" class="logo">AS<span>.</span></a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#expertise">Expertise</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#contact" class="nav-contact">Let's Connect</a>
     </nav>
   </header>
 
   <main>
-    <section class="hero" id="home">
-      <div class="hero-topline">
-        <span>PORTFOLIO / 2026—27</span>
-        <span class="availability"><i></i> OPEN TO OPPORTUNITIES</span>
+    <!-- HERO -->
+    <section class="hero section" id="home">
+      <div class="hero-content reveal">
+        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
+
+        <p class="hero-intro">HELLO, I'M</p>
+        <h1>Uppalapati<br><span>Asmitha Sai.</span></h1>
+
+        <h2 class="hero-role">
+          Building at the intersection of
+          <span id="changingRole">Artificial Intelligence</span>
+        </h2>
+
+        <p class="hero-description">
+          I am a Computer Science student specialising in Artificial Intelligence
+          and Machine Learning, passionate about turning ideas into useful
+          technology through intelligent systems, data-driven solutions and
+          thoughtful web experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">Explore My Work <span>↗</span></a>
+          <a class="btn btn-outline" href="resume.pdf" target="_blank" rel="noopener">View Resume ↗</a>
+        </div>
+
+        <div class="hero-socials">
+          <a href="https://github.com/asmitha3005" target="_blank" rel="noopener">GITHUB ↗</a>
+          <a href="https://www.linkedin.com/in/asmitha-sai-uppalapati-1630042bb/" target="_blank" rel="noopener">LINKEDIN ↗</a>
+          <span>BASED IN INDIA</span>
+        </div>
       </div>
 
-      <div class="hero-copy">
-        <p class="eyebrow">COMPUTER SCIENCE · AI & MACHINE LEARNING</p>
-        <h1>Uppalapati<br><span>Asmitha Sai<span class="period">.</span></span></h1>
-        <div class="hero-bottom">
-          <p class="hero-description">
-            Building at the intersection of intelligent technology,
-            data and digital experiences.
+      <div class="hero-art reveal">
+        <div class="art-grid"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+        <div class="orbit orbit-three"></div>
+        <div class="core">
+          <div class="core-inner">AS</div>
+        </div>
+        <div class="floating-label label-ai">AI / ML</div>
+        <div class="floating-label label-code">PYTHON</div>
+        <div class="floating-label label-data">DATA</div>
+        <div class="art-caption">IDEAS INTO INTELLIGENT SOLUTIONS</div>
+      </div>
+
+      <a href="#about" class="scroll-indicator">SCROLL TO EXPLORE <span>↓</span></a>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+      <div class="section-heading reveal">
+        <p class="section-kicker">01 / GET TO KNOW ME</p>
+        <h2>More than code.<br><span>A mindset for creating.</span></h2>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-main reveal">
+          <p class="large-copy">
+            I enjoy exploring how technology can solve real-world problems.
+            My interests span artificial intelligence, machine learning,
+            data science and web development.
           </p>
-          <div class="hero-actions">
-            <a class="button button-light" href="#work">EXPLORE MY WORK <span>↘</span></a>
-            <a class="text-button" href="#about">DISCOVER MORE <span>↗</span></a>
+          <p>
+            As a B.Tech Computer Science student specialising in AI & ML at
+            Sanskriti University, I am building a foundation in programming,
+            machine learning concepts, data handling and application development.
+          </p>
+          <p>
+            I enjoy learning by building. From an agriculture-focused AI
+            application to data science experiments and web experiences, each
+            project helps me connect concepts with practical implementation.
+          </p>
+          <p>
+            My goal is to keep growing as a technology professional, contribute
+            to meaningful products, and work with teams that value curiosity,
+            experimentation and continuous improvement.
+          </p>
+        </div>
+
+        <div class="about-side reveal">
+          <div class="info-card">
+            <span class="info-number">01</span>
+            <h3>Curious Learner</h3>
+            <p>Exploring emerging technologies and continuously strengthening my technical foundation.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-number">02</span>
+            <h3>Project Driven</h3>
+            <p>Turning concepts into practical applications through experimentation and implementation.</p>
+          </div>
+          <div class="info-card">
+            <span class="info-number">03</span>
+            <h3>Growth Focused</h3>
+            <p>Looking for opportunities to learn, collaborate and contribute to real-world projects.</p>
           </div>
         </div>
       </div>
-
-      <div class="scene-wrap">
-        <div class="scene-label scene-label-left">
-          <span>01 — DIGITAL FORM</span>
-          <span>INTERACTIVE 3D ENVIRONMENT</span>
-        </div>
-        <div id="three-scene" aria-label="Interactive abstract metallic 3D sculpture"></div>
-        <div class="scene-label scene-label-right">
-          <span>ROTATE / EXPLORE</span>
-          <span>AI · CODE · INNOVATION</span>
-        </div>
-        <div class="scene-coordinate">28° 37' N &nbsp; / &nbsp; 77° 13' E</div>
-      </div>
-
-      <div class="hero-footer">
-        <span>SCROLL TO EXPLORE</span>
-        <span class="scroll-line"></span>
-        <span>DESIGNED WITH INTENTION</span>
-      </div>
     </section>
 
-    <section class="about section" id="about">
-      <div class="section-index"><span>01</span> / ABOUT</div>
-      <div class="about-layout">
-        <h2 class="section-title">Curious by nature.<br><span>Driven by possibility.</span></h2>
-        <div class="about-content">
-          <p class="large-copy">
-            I am a Computer Science student specializing in
-            Artificial Intelligence and Machine Learning.
-          </p>
-          <p>
-            I enjoy exploring intelligent technologies, working with data,
-            developing with Python and creating thoughtful web experiences.
-            I believe good technology should combine strong engineering
-            with clear, purposeful design.
-          </p>
-          <p>
-            I am continuously learning, experimenting and looking for
-            opportunities to contribute to meaningful products and teams.
-          </p>
-          <a class="text-button" href="#contact">LET'S CONNECT <span>↗</span></a>
-        </div>
-      </div>
-      <div class="about-strip">
-        <div><strong>05</strong><span>FEATURED PROJECTS</span></div>
-        <div><strong>AI + WEB</strong><span>AREAS OF INTEREST</span></div>
-        <div><strong>2027</strong><span>EXPECTED GRADUATION</span></div>
-      </div>
-    </section>
-
-    <section class="expertise section" id="expertise">
-      <div class="section-index"><span>02</span> / EXPERTISE</div>
-      <div class="section-heading">
-        <h2 class="section-title">Tools for turning<br><span>ideas into impact.</span></h2>
-        <p>Technologies and disciplines I work with and continue to develop.</p>
+    <!-- EXPERTISE -->
+    <section class="section" id="expertise">
+      <div class="section-heading reveal">
+        <p class="section-kicker">02 / AREAS OF INTEREST</p>
+        <h2>What I love<br><span>working on.</span></h2>
+        <p class="section-subtitle">A growing skill set across intelligent technology and digital development.</p>
       </div>
 
       <div class="expertise-grid">
-        <article class="expertise-card">
-          <span class="card-number">01 / PROGRAMMING</span>
-          <div class="expertise-symbol">{"</>"}</div>
-          <h3>Programming</h3>
-          <p>Writing structured code and solving problems through programming.</p>
-          <div class="chip-list"><span>Python</span><span>JavaScript</span><span>SQL</span></div>
+        <article class="expertise-card reveal">
+          <div class="card-index">01</div>
+          <div class="expertise-icon">✳</div>
+          <h3>Artificial Intelligence & ML</h3>
+          <p>Exploring machine learning workflows, predictive models, data preprocessing and practical AI applications.</p>
+          <div class="tag-list"><span>Machine Learning</span><span>TensorFlow / Keras</span><span>Model Building</span></div>
         </article>
-        <article class="expertise-card">
-          <span class="card-number">02 / INTELLIGENCE</span>
-          <div class="expertise-symbol">◎</div>
-          <h3>AI & Machine Learning</h3>
-          <p>Exploring predictive models, data preparation and intelligent systems.</p>
-          <div class="chip-list"><span>Machine Learning</span><span>Regression</span><span>Classification</span><span>TensorFlow / Keras</span><span>Data Preprocessing</span></div>
+
+        <article class="expertise-card reveal">
+          <div class="card-index">02</div>
+          <div class="expertise-icon">⌁</div>
+          <h3>Data Science</h3>
+          <p>Working with data to understand patterns, prepare datasets, build analytical workflows and support informed decisions.</p>
+          <div class="tag-list"><span>Python</span><span>Data Preprocessing</span><span>Analysis</span></div>
         </article>
-        <article class="expertise-card">
-          <span class="card-number">03 / DIGITAL</span>
-          <div class="expertise-symbol">⌁</div>
+
+        <article class="expertise-card reveal">
+          <div class="card-index">03</div>
+          <div class="expertise-icon">◇</div>
+          <h3>Generative AI</h3>
+          <p>Developing my understanding of generative AI, prompt engineering and the possibilities of AI-powered applications.</p>
+          <div class="tag-list"><span>GenAI</span><span>Prompt Engineering</span><span>Agentic AI</span></div>
+        </article>
+
+        <article class="expertise-card reveal">
+          <div class="card-index">04</div>
+          <div class="expertise-icon">⌘</div>
           <h3>Web Development</h3>
-          <p>Building accessible, responsive and interactive web experiences.</p>
-          <div class="chip-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flask</span></div>
-        </article>
-        <article class="expertise-card">
-          <span class="card-number">04 / WORKFLOW</span>
-          <div class="expertise-symbol">⌘</div>
-          <h3>Tools & Workflow</h3>
-          <p>Using development tools to build, test and manage projects.</p>
-          <div class="chip-list"><span>Git</span><span>GitHub</span><span>VS Code</span><span>Google Colab</span></div>
+          <p>Creating responsive websites and user-focused interfaces, connecting front-end experiences with application logic.</p>
+          <div class="tag-list"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Flask</span></div>
         </article>
       </div>
     </section>
 
-    <section class="work section" id="work">
-      <div class="section-index"><span>03</span> / SELECTED WORK</div>
-      <div class="work-heading">
-        <h2 class="section-title">Selected work<span class="period">.</span></h2>
-        <p>Five projects. Different challenges. One continuous learning journey.</p>
+    <!-- TECHNICAL SKILLS -->
+    <section class="section skills-section" id="skills">
+      <div class="section-heading reveal">
+        <p class="section-kicker">03 / MY TOOLKIT</p>
+        <h2>Skills & <span>technologies.</span></h2>
+        <p class="section-subtitle">Tools and concepts I have worked with through coursework, learning and projects.</p>
       </div>
 
-      <div class="project-list">
-        <article class="project-row">
-          <div class="project-visual visual-math">
-            <div class="visual-frame">
-              <span class="visual-index">PROJECT / 01</span>
-              <span class="math-mark">∑</span>
-              <span class="visual-bottom">MATHEMATICAL LOGIC</span>
-            </div>
+      <div class="skills-layout">
+        <div class="skill-group reveal">
+          <h3><span>01</span> Programming</h3>
+          <div class="skill-chips">
+            <span>Python</span><span>JavaScript</span><span>SQL</span>
           </div>
-          <div class="project-details">
-            <span class="project-category">WEB APPLICATION</span>
-            <h3>Mathematical<br>Expression Analyzer</h3>
-            <p>A web-based application focused on analyzing mathematical expressions through an interactive interface.</p>
-            <div class="project-stack"><span>WEB DEVELOPMENT</span><span>JAVASCRIPT</span></div>
-            <a href="https://mathematical-expression-analyzer.onrender.com" target="_blank" rel="noopener" class="project-open">EXPLORE PROJECT <span>↗</span></a>
-          </div>
-          <span class="project-count">01</span>
-        </article>
+        </div>
 
-        <article class="project-row">
-          <div class="project-visual visual-portfolio">
-            <div class="visual-frame">
-              <span class="visual-index">PROJECT / 02</span>
-              <span class="portfolio-mark">AS<span>/</span></span>
-              <span class="visual-bottom">PERSONAL DIGITAL SPACE</span>
-            </div>
+        <div class="skill-group reveal">
+          <h3><span>02</span> Web & Application Development</h3>
+          <div class="skill-chips">
+            <span>HTML5</span><span>CSS3</span><span>Flask</span><span>Responsive Design</span>
           </div>
-          <div class="project-details">
-            <span class="project-category">PERSONAL WEBSITE</span>
-            <h3>Personal<br>Portfolio</h3>
-            <p>A personal website created to present my background, skills and projects in one place.</p>
-            <div class="project-stack"><span>HTML</span><span>CSS</span><span>JAVASCRIPT</span></div>
-            <a href="https://personal-protfolio-1-eotu.onrender.com" target="_blank" rel="noopener" class="project-open">EXPLORE PROJECT <span>↗</span></a>
-          </div>
-          <span class="project-count">02</span>
-        </article>
+        </div>
 
-        <article class="project-row">
-          <div class="project-visual visual-agri">
-            <div class="visual-frame">
-              <span class="visual-index">PROJECT / 03</span>
-              <span class="agri-mark">AG<span>R</span>I</span>
-              <span class="visual-bottom">INTELLIGENCE FOR AGRICULTURE</span>
-            </div>
+        <div class="skill-group reveal">
+          <h3><span>03</span> AI & Data</h3>
+          <div class="skill-chips">
+            <span>Machine Learning</span><span>TensorFlow</span><span>Keras</span>
+            <span>Data Preprocessing</span><span>Regression</span><span>Classification</span>
+            <span>Generative AI</span><span>Prompt Engineering</span>
           </div>
-          <div class="project-details">
-            <span class="project-category">AI & MACHINE LEARNING</span>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3><span>04</span> Tools & Platforms</h3>
+          <div class="skill-chips">
+            <span>Git</span><span>GitHub</span><span>VS Code</span>
+            <span>Google Colab</span><span>Render</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="skills-note reveal">
+        <span class="note-mark">+</span>
+        <p>I believe in learning tools through application. My toolkit continues to evolve as I take on new projects and explore new technologies.</p>
+      </div>
+    </section>
+
+    <!-- SOFT SKILLS -->
+    <section class="section soft-section" id="soft-skills">
+      <div class="section-heading reveal">
+        <p class="section-kicker">04 / BEYOND TECHNICAL SKILLS</p>
+        <h2>How I work with <span>people & ideas.</span></h2>
+      </div>
+
+      <div class="soft-grid">
+        <div class="soft-item reveal"><span>01</span><h3>Communication</h3><p>Sharing ideas clearly and listening to different perspectives.</p></div>
+        <div class="soft-item reveal"><span>02</span><h3>Problem Solving</h3><p>Breaking challenges into manageable steps and exploring solutions.</p></div>
+        <div class="soft-item reveal"><span>03</span><h3>Teamwork</h3><p>Collaborating, contributing and learning from others.</p></div>
+        <div class="soft-item reveal"><span>04</span><h3>Adaptability</h3><p>Adjusting to new tools, tasks and changing project needs.</p></div>
+        <div class="soft-item reveal"><span>05</span><h3>Time Management</h3><p>Organising tasks and working towards defined deadlines.</p></div>
+        <div class="soft-item reveal"><span>06</span><h3>Creativity</h3><p>Exploring different approaches to turn ideas into experiences.</p></div>
+        <div class="soft-item reveal"><span>07</span><h3>Continuous Learning</h3><p>Staying curious and consistently developing new skills.</p></div>
+        <div class="soft-item reveal"><span>08</span><h3>Initiative</h3><p>Taking ownership of learning and moving projects forward.</p></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section class="section projects-section" id="projects">
+      <div class="section-heading reveal">
+        <p class="section-kicker">05 / SELECTED WORK</p>
+        <h2>Ideas brought<br><span>into reality.</span></h2>
+        <p class="section-subtitle">A selection of five projects that reflect my interests in AI, data and web development.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-featured reveal">
+          <div class="project-topline"><span>01 / AI & AGRICULTURE</span><span>WEB APPLICATION</span></div>
+          <div class="project-art agri-art"><div class="art-symbol">AG<span>+</span></div><div class="art-orbit"></div></div>
+          <div class="project-content">
             <h3>AgriMind</h3>
-            <p>An agriculture-focused project exploring AI-based plant disease detection and helpful farming insights.</p>
-            <div class="project-stack"><span>PYTHON</span><span>FLASK</span><span>TENSORFLOW</span></div>
-            <a href="https://agrimind-ti1b.onrender.com" target="_blank" rel="noopener" class="project-open">EXPLORE PROJECT <span>↗</span></a>
+            <p>An agriculture-focused application exploring AI-assisted plant disease identification and farmer support. The project brings together image-based prediction and an accessible web interface.</p>
+            <div class="project-tags"><span>Python</span><span>Flask</span><span>TensorFlow / Keras</span><span>AI</span></div>
+            <a href="https://agrimind-ti1b.onrender.com" target="_blank" rel="noopener" class="project-link">Explore Project <span>↗</span></a>
           </div>
-          <span class="project-count">03</span>
         </article>
 
-        <article class="project-row">
-          <div class="project-visual visual-charge">
-            <div class="visual-frame">
-              <span class="visual-index">PROJECT / 04</span>
-              <span class="charge-mark">ϟ</span>
-              <span class="visual-bottom">ENERGY DATA / ANALYSIS</span>
-            </div>
+        <article class="project-card reveal">
+          <div class="project-topline"><span>02 / DATA SCIENCE</span><span>ML PROJECT</span></div>
+          <div class="project-art charge-art"><div class="chart-lines"><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-label">DATA / FORECAST</div></div>
+          <div class="project-content">
+            <h3>Charge Without Spikes</h3>
+            <p>A machine learning assessment project focused on charging data, baseline analysis, forecasting and battery safety checks.</p>
+            <div class="project-tags"><span>Python</span><span>Machine Learning</span><span>Forecasting</span><span>Data Analysis</span></div>
+            <a href="https://github.com/asmitha3005/charge-without-spikes" target="_blank" rel="noopener" class="project-link">View Repository <span>↗</span></a>
           </div>
-          <div class="project-details">
-            <span class="project-category">MACHINE LEARNING</span>
-            <h3>Charge Without<br>Spikes</h3>
-            <p>A machine learning project focused on charging data, forecasting and battery-related analysis.</p>
-            <div class="project-stack"><span>PYTHON</span><span>MACHINE LEARNING</span><span>DATA SCIENCE</span></div>
-            <a href="https://github.com/asmitha3005/charge-without-spikes" target="_blank" rel="noopener" class="project-open">VIEW REPOSITORY <span>↗</span></a>
-          </div>
-          <span class="project-count">04</span>
         </article>
 
-        <article class="project-row">
-          <div class="project-visual visual-beauty">
-            <div class="visual-frame">
-              <span class="visual-index">PROJECT / 05</span>
-              <span class="beauty-mark">A<span>.</span>B</span>
-              <span class="visual-bottom">BEAUTY / DESIGN / EXPERIENCE</span>
-            </div>
+        <article class="project-card reveal">
+          <div class="project-topline"><span>03 / WEB DEVELOPMENT</span><span>LIVE APPLICATION</span></div>
+          <div class="project-art math-art"><div class="math-symbol">∑ <span>ƒ(x)</span> π</div><div class="math-caption">LOGIC · EXPRESSIONS · ANALYSIS</div></div>
+          <div class="project-content">
+            <h3>Mathematical Expression Analyzer</h3>
+            <p>A web-based project centred on mathematical expressions, combining a focused interface with application logic.</p>
+            <div class="project-tags"><span>Web Development</span><span>JavaScript</span><span>Problem Solving</span></div>
+            <a href="https://mathematical-expression-analyzer.onrender.com" target="_blank" rel="noopener" class="project-link">View Live Project <span>↗</span></a>
           </div>
-          <div class="project-details">
-            <span class="project-category">CREATIVE WEBSITE</span>
-            <h3>Asmmitha<br>Beauty Studio</h3>
-            <p>A beauty studio website designed to showcase services, makeup looks and business information.</p>
-            <div class="project-stack"><span>WEB DESIGN</span><span>HTML</span><span>CSS</span></div>
-            <a href="https://asmitha3005.github.io/asmmitha-beauty-studio/" target="_blank" rel="noopener" class="project-open">EXPLORE PROJECT <span>↗</span></a>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-topline"><span>04 / FRONT-END DESIGN</span><span>WEBSITE</span></div>
+          <div class="project-art beauty-art"><div class="beauty-monogram">B<span>.</span></div><div class="beauty-caption">BEAUTY · STYLE · EXPERIENCE</div></div>
+          <div class="project-content">
+            <h3>Asmmitha Beauty Studio</h3>
+            <p>A beauty studio website concept designed to present services and visual content through a clean, elegant online experience.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>GitHub Pages</span></div>
+            <a href="https://asmitha3005.github.io/asmmitha-beauty-studio/" target="_blank" rel="noopener" class="project-link">View Live Website <span>↗</span></a>
           </div>
-          <span class="project-count">05</span>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-topline"><span>05 / PERSONAL BRAND</span><span>PORTFOLIO</span></div>
+          <div class="project-art portfolio-art"><div class="portfolio-window"><span></span><span></span><span></span><b>AS.</b></div></div>
+          <div class="project-content">
+            <h3>Personal Portfolio</h3>
+            <p>My personal portfolio website, created to showcase my technical interests, projects, learning journey and professional profile.</p>
+            <div class="project-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Web Design</span></div>
+            <a href="https://personal-protfolio-1-eotu.onrender.com" target="_blank" rel="noopener" class="project-link">Visit Portfolio <span>↗</span></a>
+          </div>
         </article>
       </div>
     </section>
 
-    <section class="education section" id="education">
-      <div class="section-index"><span>04</span> / EDUCATION</div>
-      <div class="education-layout">
-        <h2 class="section-title">The foundation<br><span>behind the work.</span></h2>
-        <div class="education-list">
-          <article class="education-item">
-            <span class="education-year">2023 — 2027</span>
-            <div><h3>B.Tech — Computer Science & Engineering (AI & ML)</h3><p>Sanskriti University</p></div>
-            <span class="education-arrow">↗</span>
-          </article>
-          <article class="education-item">
-            <span class="education-year">2021 — 2023</span>
-            <div><h3>Intermediate — MPC</h3><p>Narayana Junior College</p></div>
-            <span class="education-arrow">↗</span>
-          </article>
-          <article class="education-item">
-            <span class="education-year">2020 — 2021</span>
-            <div><h3>Secondary School Certificate</h3><p>Narayana E.M High School</p></div>
-            <span class="education-arrow">↗</span>
-          </article>
-          <div class="current-learning">
-            <span class="learning-icon">✳</span>
-            <div><small>CURRENTLY EXPLORING</small><h3>Data Science with Generative AI</h3><p>Medha Institute and Technology</p></div>
+    <!-- APPROACH -->
+    <section class="section approach-section">
+      <div class="section-heading reveal">
+        <p class="section-kicker">06 / MY WORKING STYLE</p>
+        <h2>From curiosity<br><span>to creation.</span></h2>
+        <p class="section-subtitle">A simple process that guides the way I approach projects and learning.</p>
+      </div>
+
+      <div class="process-grid">
+        <div class="process-step reveal"><span>01</span><div class="process-line"></div><h3>Understand</h3><p>Identify the problem, explore the requirements and define the goal.</p></div>
+        <div class="process-step reveal"><span>02</span><div class="process-line"></div><h3>Explore</h3><p>Research concepts, tools and possible approaches before implementation.</p></div>
+        <div class="process-step reveal"><span>03</span><div class="process-line"></div><h3>Build</h3><p>Develop the solution, experiment with ideas and connect the components.</p></div>
+        <div class="process-step reveal"><span>04</span><div class="process-line"></div><h3>Improve</h3><p>Test, review and refine the work through continuous learning.</p></div>
+      </div>
+    </section>
+
+    <!-- JOURNEY -->
+    <section class="section journey-section" id="journey">
+      <div class="section-heading reveal">
+        <p class="section-kicker">07 / EDUCATION & DEVELOPMENT</p>
+        <h2>My learning <span>journey.</span></h2>
+      </div>
+
+      <div class="journey-layout">
+        <div class="timeline">
+          <div class="timeline-item reveal">
+            <span class="timeline-date">2023 — 2027</span>
+            <div><h3>B.Tech — Computer Science & Engineering (AI & ML)</h3><h4>Sanskriti University</h4><p>Building a foundation in computer science, programming, artificial intelligence and machine learning.</p></div>
           </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-date">2021 — 2023</span>
+            <div><h3>Intermediate — MPC</h3><h4>Narayana Junior College</h4><p>Studied Mathematics, Physics and Chemistry.</p></div>
+          </div>
+          <div class="timeline-item reveal">
+            <span class="timeline-date">2020 — 2021</span>
+            <div><h3>Secondary School Certificate</h3><h4>Narayana E.M High School</h4><p>Completed secondary school education.</p></div>
+          </div>
+        </div>
+
+        <aside class="learning-panel reveal">
+          <p class="section-kicker">CURRENTLY LEARNING</p>
+          <div class="learning-icon">✧</div>
+          <h3>Data Science with Generative AI</h3>
+          <p>Medha Institute and Technology</p>
+          <p class="learning-description">Expanding my understanding of data science and generative AI through structured learning.</p>
+          <div class="learning-status"><span></span> IN PROGRESS</div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CERTIFICATIONS -->
+    <section class="section certifications-section">
+      <div class="section-heading reveal">
+        <p class="section-kicker">08 / CONTINUOUS DEVELOPMENT</p>
+        <h2>Learning beyond<br><span>the classroom.</span></h2>
+      </div>
+
+      <div class="cert-grid">
+        <div class="cert-card reveal"><span>01</span><div><h3>Web Development</h3><p>iStop · Certified by IIT Guwahati</p></div><span class="cert-arrow">↗</span></div>
+        <div class="cert-card reveal"><span>02</span><div><h3>Tata Virtual Experience Program</h3><p>Forage</p></div><span class="cert-arrow">↗</span></div>
+        <div class="cert-card reveal"><span>03</span><div><h3>SQL Bootcamp</h3><p>Let's Upgrade</p></div><span class="cert-arrow">↗</span></div>
+        <div class="cert-card reveal"><span>04</span><div><h3>JavaScript Bootcamp</h3><p>Let's Upgrade</p></div><span class="cert-arrow">↗</span></div>
+        <div class="cert-card reveal"><span>05</span><div><h3>HTML & CSS Bootcamp</h3><p>Let's Upgrade</p></div><span class="cert-arrow">↗</span></div>
+        <div class="cert-card reveal"><span>06</span><div><h3>Introduction to Generative AI Prompting</h3><p>Let's Upgrade</p></div><span class="cert-arrow">↗</span></div>
+        <div class="cert-card reveal"><span>07</span><div><h3>Machine Learning Internship Training</h3><p>Vital Skills · Two-month learning experience</p></div><span class="cert-arrow">↗</span></div>
+      </div>
+    </section>
+
+    <!-- ACHIEVEMENT -->
+    <section class="section achievement-section">
+      <div class="achievement-panel reveal">
+        <div class="achievement-icon">✦</div>
+        <div>
+          <p class="section-kicker">09 / PROJECT RECOGNITION</p>
+          <h2>Learning, building<br><span>and achieving.</span></h2>
+          <p>Recognised with second place at the Spark project event for project work and presentation.</p>
+        </div>
+        <div class="achievement-side">SPARK<br><span>2ND PLACE</span></div>
+      </div>
+    </section>
+
+    <!-- CAREER GOALS -->
+    <section class="section goals-section">
+      <div class="section-heading reveal">
+        <p class="section-kicker">10 / WHAT'S NEXT</p>
+        <h2>Focused on the<br><span>next opportunity.</span></h2>
+      </div>
+      <div class="goals-content reveal">
+        <p class="large-copy">I am looking forward to opportunities where I can learn from experienced teams, contribute to meaningful projects and grow through hands-on experience.</p>
+        <div class="goal-tags">
+          <span>AI / ML Internships</span>
+          <span>Data Science</span>
+          <span>Generative AI</span>
+          <span>Python Development</span>
+          <span>Web Development</span>
+          <span>Entry-Level Opportunities</span>
         </div>
       </div>
     </section>
 
-    <section class="contact section" id="contact">
-      <div class="contact-top"><span>05 / GET IN TOUCH</span><span>THE NEXT CHAPTER STARTS HERE</span></div>
-      <div class="contact-main">
-        <p class="eyebrow">OPEN TO LEARNING · COLLABORATION · OPPORTUNITIES</p>
-        <h2>Let's make<br><span>something matter.</span></h2>
-        <p class="contact-description">Interested in working together or discussing an opportunity? Find me through the links below.</p>
+    <!-- CONTACT -->
+    <section class="section contact-section" id="contact">
+      <div class="contact-panel reveal">
+        <p class="section-kicker">11 / LET'S CONNECT</p>
+        <h2>Have an idea?<br><span>Let's build something.</span></h2>
+        <p>I'm open to connecting with recruiters, developers, mentors and teams working on interesting technology.</p>
+
+        <div class="contact-actions">
+          <a class="btn btn-primary" href="mailto:YOUR_EMAIL@example.com">Send an Email ↗</a>
+          <a class="btn btn-outline" href="https://www.linkedin.com/in/asmitha-sai-uppalapati-1630042bb/" target="_blank" rel="noopener">Connect on LinkedIn ↗</a>
+        </div>
+
         <div class="contact-links">
-          <a href="https://www.linkedin.com/in/asmitha-sai-uppalapati-1630042bb/" target="_blank" rel="noopener">LINKEDIN <span>↗</span></a>
-          <a href="https://github.com/asmitha3005" target="_blank" rel="noopener">GITHUB <span>↗</span></a>
-          <a href="mailto:" id="emailLink">EMAIL <span>↗</span></a>
+          <a href="https://github.com/asmitha3005" target="_blank" rel="noopener">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/asmitha-sai-uppalapati-1630042bb/" target="_blank" rel="noopener">LinkedIn ↗</a>
+          <a href="#home">Back to top ↑</a>
         </div>
       </div>
-      <div class="contact-bottom"><span>UPPALAPATI ASMITHA SAI</span><span>BUILT WITH CURIOSITY & PURPOSE</span></div>
     </section>
   </main>
 
   <footer class="footer">
-    <a class="brand" href="#home">AS<span>/</span></a>
-    <span>© <span id="year"></span> UPPALAPATI ASMITHA SAI</span>
-    <a href="#home">BACK TO TOP ↑</a>
+    <a href="#home" class="logo">AS<span>.</span></a>
+    <p>Designed & developed by Uppalapati Asmitha Sai</p>
+    <p>© <span id="year"></span> · All rights reserved.</p>
   </footer>
 
-  <script type="module" src="script.js"></script>
+  <script src="script.js"></script>
 </body>
 </html>
